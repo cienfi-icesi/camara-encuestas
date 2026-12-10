@@ -21,12 +21,12 @@
    "rol": "cienfi"
   }
  ],
- "fecha_corrida": "2026-12-09",
- "generado_en": "2026-12-09T09:20:02-05:00",
- "actualizado_en": "2026-12-09T09:20:02-05:00",
- "sello": "25df94dd9419",
- "publicado_en": "2026-12-09T09:22:03-05:00",
- "modo_modelo": 702,
- "modo_heuristico": 3,
+ "fecha_corrida": "2026-12-10",
+ "generado_en": "2026-12-10T11:43:32-05:00",
+ "actualizado_en": "2026-12-10T11:43:32-05:00",
+ "sello": "7c2884b08f72",
+ "publicado_en": "2026-12-10T11:44:20-05:00",
+ "modo_modelo": 701,
+ "modo_heuristico": 4,
  "modelo": "sonnet"
 }
